@@ -59,7 +59,7 @@ export const portfolioData = {
   link: "https://weather-dashboard-pi-plum.vercel.app/",
   repo: "https://github.com/MziwamangwevuNtutu/weather-dashboard",
   repoBackend: "https://github.com/MziwamangwevuNtutu/WeatherApp_Backend",
-  "live demo" : "https://weatherapp-backend-1t5g.onrender.com/actuator/health",
+  "live demo" : "https://weather-dashboard-pi-plum.vercel.app/",
 },
   ]
 };
