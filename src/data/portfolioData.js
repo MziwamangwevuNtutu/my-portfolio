@@ -1,6 +1,7 @@
 import movieLibraryImg from "../assets/Movie-Library.png"
 import TodoImg from "../assets/Todo.png"
 import LMSImage from "../assets/Loan Management System.png"
+import weatherDashboardImg from "../assets/WeatherDashboard.png";
 
 export const portfolioData = {
   personal: {
@@ -55,7 +56,7 @@ export const portfolioData = {
   title: " Weather Dashboard",
   description: "Full-stack weather dashboard with Spring Boot API on serverless PostgreSQL (Neon), Dockerized and deployed free on Render + Vercel.",
   tags: ["React", "Java", "PostgreSQL"],
-  image: "/weather-dashboard.png",
+  image: weatherDashboardImg,
   link: "https://weather-dashboard-pi-plum.vercel.app/",
   repo: "https://github.com/MziwamangwevuNtutu/weather-dashboard",
   repoBackend: "https://github.com/MziwamangwevuNtutu/WeatherApp_Backend",
