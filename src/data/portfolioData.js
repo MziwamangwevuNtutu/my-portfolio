@@ -52,8 +52,8 @@ export const portfolioData = {
     },
   {
   id: 4,
-  title: "Telecom Weather Dashboard",
-  description: "Full-stack weather & network dashboard — Spring Boot API on serverless PostgreSQL (Neon), Dockerized and deployed free on Render + Vercel.",
+  title: " Weather Dashboard",
+  description: "Full-stack weather dashboard with Spring Boot API on serverless PostgreSQL (Neon), Dockerized and deployed free on Render + Vercel.",
   tags: ["React", "Java", "PostgreSQL"],
   image: "/weather-dashboard.png",
   link: "https://weather-dashboard-pi-plum.vercel.app/",

@@ -35,7 +35,7 @@ const ProjectCard = ({ project }) => {
             { href: project.repo, label: 'Front-end Code', icon: '📁' },
             { href: project.repoBackend, label: 'Backend Code', icon: '📁' },
             { href: project.link, label: 'Click here for a Live Demo' },
-            { href: project["live demo"], label: 'Live Demo', icon: '🎬 ' },
+            { href: project["live demo"], label: '', icon: '🌐' },
           ]
             .filter(({ href }) => href && href !== 'https://demo.com')
             .map(({ href, label, icon }) => (
