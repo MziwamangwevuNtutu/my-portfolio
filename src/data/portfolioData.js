@@ -50,16 +50,16 @@ export const portfolioData = {
       repo: "https://github.com/MziwamangwevuNtutu/Loan-Management-System--4-",
       repoBackend: ""
     },
-    {
-      id: 4,
-      title: "Telecom Weather Dashboard",
-      description: "Full-stack weather & network-conditions dashboard. A Spring Boot REST API backed by serverless PostgreSQL (Neon), containerized with a multi-stage Docker build and deployed to Render's free tier. The JVM was tuned (capped heap + Serial GC) to fit a 512 MB container, and HikariCP keep-alive + UptimeRobot were configured to defeat serverless cold-starts — producing an always-on, zero-cost deployment.",
-      tags: ["React", "Java", "Spring Boot", "PostgreSQL", "Docker", "Render", "Vercel", "Neon"],
-      image: "https://placehold.co/600x400/4F46E5/FFFFFF?text=Telecom+Weather+Dashboard",
-      link: "https://weather-dashboard-pi-plum.vercel.app/",
-      repo: "https://github.com/MziwamangwevuNtutu/weather-dashboard",
-      repoBackend: "https://github.com/MziwamangwevuNtutu/WeatherApp_Backend",
-      api: "https://weatherapp-backend-1t5g.onrender.com/actuator/health",
-    },
+  {
+  id: 4,
+  title: "Telecom Weather Dashboard",
+  description: "Full-stack weather & network dashboard — Spring Boot API on serverless PostgreSQL (Neon), Dockerized and deployed free on Render + Vercel.",
+  tags: ["React", "Java", "PostgreSQL"],
+  image: "/weather-dashboard.png",
+  link: "https://weather-dashboard-pi-plum.vercel.app/",
+  repo: "https://github.com/MziwamangwevuNtutu/weather-dashboard",
+  repoBackend: "https://github.com/MziwamangwevuNtutu/WeatherApp_Backend",
+  "live demo" : "https://weatherapp-backend-1t5g.onrender.com/actuator/health",
+},
   ]
 };
