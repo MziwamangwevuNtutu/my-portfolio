@@ -21,17 +21,17 @@ export const portfolioData = {
     "PostgreSQL", "MySQL", "Docker", "Render", "Vercel", "Neon", "Python"
   ],
   projects: [
-   {
-  id: 1,
-  title: "Movie Library Dashboard",
-  description: "Full-stack movie library — Spring Boot API on serverless PostgreSQL (Neon), Dockerized and deployed free on Render + Vercel.",
-  tags: ["React", "Java", "PostgreSQL"],
-  image: movieLibraryImg,
-  link: "https://movie-library-ten-beta.vercel.app/",
-  repo: "https://github.com/MziwamangwevuNtutu/movie-library",
-  repoBackend: "https://github.com/MziwamangwevuNtutu/Movie-Library-Backend",
-  api: "https://movie-library-backend-fz7m.onrender.com/movies/actuator/health",
-},
+    {
+      id: 1,
+      title: "Movie Library Dashboard",
+      description: "Full-stack movie library — Spring Boot API on serverless PostgreSQL (Neon), Dockerized and deployed free on Render + Vercel.",
+      tags: ["React", "Java", "PostgreSQL"],
+      image: movieLibraryImg,
+      link: "https://movie-library-ten-beta.vercel.app/",
+      repo: "https://github.com/MziwamangwevuNtutu/movie-library",
+      repoBackend: "https://github.com/MziwamangwevuNtutu/Movie-Library-Backend",
+      api: "https://movie-library-backend-fz7m.onrender.com/movies/actuator/health",
+    },
     {
       id: 2,
       title: "To-do List Application",
@@ -40,7 +40,7 @@ export const portfolioData = {
       image: TodoImg,
       link: "https://extraordinary-salmiakki-8a77d6.netlify.app/",
       repo: "https://github.com/MziwamangwevuNtutu/todo-frontend",
-      repoBackend: "https://github.com/MziwamangwevuNtutu/ToDoList-Backend"
+      repoBackend: "https://github.com/MziwamangwevuNtutu/ToDoList-Backend",
     },
     {
       id: 3,
@@ -50,18 +50,18 @@ export const portfolioData = {
       image: LMSImage,
       link: "https://demo.com",
       repo: "https://github.com/MziwamangwevuNtutu/Loan-Management-System--4-",
-      repoBackend: ""
+      repoBackend: "",
     },
-  {
-  id: 4,
-  title: " Weather Dashboard",
-  description: "Full-stack weather dashboard with Spring Boot API on serverless PostgreSQL (Neon), Dockerized and deployed free on Render + Vercel.",
-  tags: ["React", "Java", "PostgreSQL"],
-  image: weatherDashboardImg,
-  link: "https://weather-dashboard-pi-plum.vercel.app/",
-  repo: "https://github.com/MziwamangwevuNtutu/weather-dashboard",
-  repoBackend: "https://github.com/MziwamangwevuNtutu/WeatherApp_Backend",
-  "live demo" : "https://weather-dashboard-pi-plum.vercel.app/",
-},
+    {
+      id: 4,
+      title: "Weather Dashboard",
+      description: "Full-stack weather dashboard with Spring Boot API on serverless PostgreSQL (Neon), Dockerized and deployed free on Render + Vercel.",
+      tags: ["React", "Java", "PostgreSQL"],
+      image: weatherDashboardImg,
+      link: "https://weather-dashboard-pi-plum.vercel.app/",
+      repo: "https://github.com/MziwamangwevuNtutu/weather-dashboard",
+      repoBackend: "https://github.com/MziwamangwevuNtutu/WeatherApp_Backend",
+      api: "https://weatherapp-backend-1t5g.onrender.com/actuator/health",
+    },
   ]
 };
