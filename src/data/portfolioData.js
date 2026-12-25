@@ -21,16 +21,17 @@ export const portfolioData = {
     "PostgreSQL", "MySQL", "Docker", "Render", "Vercel", "Neon", "Python"
   ],
   projects: [
-    {
-      id: 1,
-      title: "Movie Library Dashboard",
-      description: "A dynamic dashboard for managing and exploring a movie library, built with React for the frontend and Java with Spring Boot for the backend.",
-      tags: ["React", "Java", "MySQL"],
-      image: movieLibraryImg,
-      link: "https://teal-gingersnap-06b461.netlify.app/",
-      repo: "https://github.com/MziwamangwevuNtutu/movie-library",
-      repoBackend: "https://github.com/MziwamangwevuNtutu/Movie-Library-Backend"
-    },
+   {
+  id: 1,
+  title: "Movie Library Dashboard",
+  description: "Full-stack movie library — Spring Boot API on serverless PostgreSQL (Neon), Dockerized and deployed free on Render + Vercel.",
+  tags: ["React", "Java", "PostgreSQL"],
+  image: movieLibraryImg,
+  link: "https://movie-library-ten-beta.vercel.app/",
+  repo: "https://github.com/MziwamangwevuNtutu/movie-library",
+  repoBackend: "https://github.com/MziwamangwevuNtutu/Movie-Library-Backend",
+  api: "https://movie-library-backend-fz7m.onrender.com/movies/actuator/health",
+},
     {
       id: 2,
       title: "To-do List Application",
